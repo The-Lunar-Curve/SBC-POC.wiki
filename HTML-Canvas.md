@@ -26,11 +26,11 @@ var original = function() {
 var imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
 var pixelData = imageData.data;
 
-for (var i = 0; i < data.length; i += 4) {
-     var red = data[i];
-     var green = data[i + 1];
-     var blue = data[i + 2];
-     var alpha = data[i + 3];
+for (var i = 0; i < pixelData.length; i += 4) {
+     var red = pixelData[i];
+     var green = pixelData[i + 1];
+     var blue = pixelData[i + 2];
+     var alpha = pixelData[i + 3];
  }
 ```
 

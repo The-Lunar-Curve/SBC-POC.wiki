@@ -2,18 +2,36 @@ Search By Color requires HTML Canvas in order to extract pixel data.
 
 We followed the tutorial in this [link](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas) to get started.
 
-`var img = new Image();`
-`img.crossOrigin = 'anonymous';`
-`img.src = './assets/rhino.jpg';`
+### Setup
 
-`var canvas = document.getElementById('canvas');`
-`var ctx = canvas.getContext('2d');`
+```var img = new Image();
+img.crossOrigin = 'anonymous';
+img.src = './link/to/image.jpg';
 
-`img.onload = function() {`
-    `ctx.drawImage(img, 0, 0);`
-`};`
+var canvas = document.getElementById('canvas');
+var ctx = canvas.getContext('2d');
 
-`var original = function() {`
-    `ctx.drawImage(img, 0, 0);`
-`};`
+img.onload = function() {
+    ctx.drawImage(img, 0, 0);
+};
+
+var original = function() {
+    ctx.drawImage(img, 0, 0);
+};
+```
+
+### The Loop
+
+``` 
+var imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+var pixelData = imageData.data;
+
+for (var i = 0; i < data.length; i += 4) {
+     var red = data[i];
+     var green = data[i + 1];
+     var blue = data[i + 2];
+     var alpha = data[i + 3];
+ }
+```
+
 

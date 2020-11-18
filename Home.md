@@ -5,4 +5,4 @@ This repository showcases our proof of concept or process in setting up the sear
 
 ### Pages
 
-[HTML Canvas](https://github.com/The-Lunar-Curve/SBC-POC/wiki/HTML-Can)
+[HTML Canvas](https://github.com/The-Lunar-Curve/SBC-POC/wiki/HTML-Canvas)

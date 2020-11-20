@@ -26,5 +26,12 @@ in this example we are using orderBy from lodash
 
 `orderBy(colors, 'value', 'desc');`
 
+### Clustering
+
+Using the k-means algorithm we will follow the steps below.
+
+Create a new array `let clusteredColors = [];`
+
+Push your first color to the new array inside of it's own array clusteredColors.push([newColorObject]);
 
 
